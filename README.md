@@ -32,6 +32,3 @@ Bubble sort was easier for me to work with since we had already used it in the J
 
 Bubble sort has an average and worst-case time complexity of O(n²), while merge sort has a time complexity of O(n log n). I would use bubble sort for smaller or nearly sorted lists and merge sort for larger datasets. The main tradeoff is that merge sort requires more memory.
 
-## How to Run
-
-Open `unit7_discussion.py` in Python IDLE and press F5. No user input is required.
